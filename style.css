@@ -1,0 +1,384 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #f3f5ef;
+    color: #25372c;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    background: #173d2b;
+    color: white;
+    padding: 30px 20px;
+    position: fixed;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    font-size: 27px;
+    margin-bottom: 5px;
+}
+
+.subjudul {
+    color: #b7d0bd;
+    font-size: 12px;
+    margin-bottom: 45px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar nav a {
+    text-decoration: none;
+    color: #e4eee6;
+    padding: 14px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #315f43;
+    color: white;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    color: #c0d4c5;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* KONTEN */
+.main-content {
+    margin-left: 250px;
+    padding: 35px;
+    width: calc(100% - 250px);
+}
+
+/* HEADER */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 15px;
+}
+
+.topbar h1 {
+    font-size: 30px;
+    color: #173d2b;
+}
+
+.topbar p {
+    color: #78877c;
+    margin-top: 7px;
+}
+
+.admin {
+    background: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0000000c;
+}
+
+/* BANNER */
+.banner {
+    background: linear-gradient(120deg, #1c5035, #477b50);
+    color: white;
+    padding: 35px;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    min-height: 160px;
+}
+
+.banner h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.banner p {
+    color: #e1eee3;
+    max-width: 550px;
+    line-height: 1.6;
+}
+
+.banner-icon {
+    font-size: 75px;
+}
+
+/* STATISTIK */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: 0 4px 15px #0000000a;
+    border-bottom: 4px solid #398052;
+}
+
+.stat-card.warning {
+    border-bottom-color: #e6a33b;
+}
+
+.stat-icon {
+    background: #e5f0e7;
+    width: 55px;
+    height: 55px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+}
+
+.warning .stat-icon {
+    background: #fff2d9;
+}
+
+.stat-card p {
+    color: #78877c;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.stat-card h2 {
+    color: #173d2b;
+    font-size: 27px;
+}
+
+/* DATA STOK */
+.inventory {
+    background: white;
+    padding: 25px;
+    border-radius: 17px;
+    box-shadow: 0 4px 15px #0000000a;
+}
+
+.inventory-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.inventory-header h2 {
+    color: #173d2b;
+    font-size: 21px;
+}
+
+.inventory-header p {
+    color: #89958c;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+.btn-tambah {
+    background: #267346;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-tambah:hover {
+    background: #174d2e;
+    transform: translateY(-2px);
+}
+
+/* PENCARIAN */
+#pencarian {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce5dc;
+    border-radius: 10px;
+    outline: none;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+#pencarian:focus {
+    border-color: #398052;
+}
+
+/* TABEL */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+thead {
+    background: #eaf2eb;
+}
+
+th {
+    color: #234c32;
+    font-size: 13px;
+    padding: 16px 12px;
+    text-align: left;
+}
+
+td {
+    padding: 16px 12px;
+    border-bottom: 1px solid #edf0eb;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background: #f7faf6;
+}
+
+/* STATUS */
+.status-aman {
+    background: #dcf4e2;
+    color: #267346;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.status-menipis {
+    background: #fff0d5;
+    color: #b77712;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* TOMBOL HAPUS */
+.hapus {
+    background: #ffe5e5;
+    color: #c43b3b;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.hapus:hover {
+    background: #f8cccc;
+}
+
+/* TENTANG */
+.about {
+    margin-top: 30px;
+    background: #e5eee4;
+    padding: 25px;
+    border-radius: 15px;
+    line-height: 1.8;
+}
+
+.about h2 {
+    color: #173d2b;
+    margin-bottom: 10px;
+}
+
+.about p {
+    color: #596a5d;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px 10px;
+    color: #879389;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .sidebar {
+        width: 190px;
+    }
+
+    .main-content {
+        margin-left: 190px;
+        width: calc(100% - 190px);
+        padding: 20px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .sidebar-footer {
+        display: none;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 15px;
+    }
+
+    .banner {
+        padding: 22px;
+    }
+
+    .banner-icon {
+        font-size: 45px;
+    }
+
+    .inventory-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .topbar {
+        align-items: flex-start;
+    }
+}

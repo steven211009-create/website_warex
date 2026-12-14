@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rumahku - Stok Perabotan Rumah Tangga</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>🏡 Rumah mamat</h2>
+        <p class="subjudul">Furniture Management</p>
+
+        <nav>
+            <a href="#dashboard" class="active">🏠 Dashboard</a>
+            <a href="#stok">📦 Data Stok</a>
+            <a href="#tentang">ℹ️ Tentang</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>© 2026 RumahKu</p>
+            <small>Kelola stok jauh lebih mudah</small>
+        </div>
+    </aside>
+
+    <!-- KONTEN UTAMA -->
+    <main class="main-content">
+
+        <header class="topbar" id="dashboard">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Selamat datang di sistem stok perabotan rumah tangga!</p>
+            </div>
+            <div class="admin">👤 Admin</div>
+        </header>
+
+        <!-- BANNER -->
+        <section class="banner">
+            <div>
+                <h2>Selamat Datang di RumahKu!</h2>
+                <p>Kelola persediaan perabotan rumah tangga dengan mudah, cepat, dan teratur.</p>
+            </div>
+            <div class="banner-icon">🛋️</div>
+        </section>
+
+        <!-- KARTU STATISTIK -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon">📦</div>
+                <div>
+                    <p>Total Barang</p>
+                    <h2 id="totalBarang">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🏷️</div>
+                <div>
+                    <p>Total Stok</p>
+                    <h2 id="totalStok">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card warning">
+                <div class="stat-icon">⚠️</div>
+                <div>
+                    <p>Stok Menipis</p>
+                    <h2 id="stokMenipis">0</h2>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- DATA STOK -->
+        <section class="inventory" id="stok">
+
+            <div class="inventory-header">
+                <div>
+                    <h2>📋 Data Stok Perabotan</h2>
+                    <p>Daftar barang yang tersedia di toko</p>
+                </div>
+
+                <button class="btn-tambah" onclick="tambahBarang()">
+                    + Tambah Barang
+                </button>
+            </div>
+
+            <input
+                type="text"
+                id="pencarian"
+                placeholder="🔍 Cari nama barang..."
+                oninput="tampilkanBarang()"
+            >
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Barang</th>
+                            <th>Kategori</th>
+                            <th>Harga</th>
+                            <th>Stok</th>
+                            <th>Status</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="daftarBarang"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- TENTANG -->
+        <section class="about" id="tentang">
+            <h2>🏡 Tentang RumahKu</h2>
+            <p>
+                RumahKu adalah website sederhana untuk membantu
+                pengelolaan stok perabotan rumah tangga.
+                Website ini dibuat menggunakan HTML, CSS, dan JavaScript.
+                
+            </p>
+            Dikembangkan Oleh: Andrew steven
+        </section>
+
+        <footer>
+            <p>RumahKu Furniture © 2026 | Website Stok Perabotan Rumah Tangga</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
